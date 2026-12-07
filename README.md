@@ -4,7 +4,7 @@
  
 I build APIs and distributed services for financial products at [Efí Bank](https://sejaefi.com.br), where reliability, security, and performance are non-negotiable. ~7 years in tech, 4+ in backend.
  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateusmartins-pereira/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-martins-pereira/)
  
 ## What I work on
  
